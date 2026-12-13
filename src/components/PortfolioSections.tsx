@@ -254,7 +254,7 @@ export const AboutSection = () => (
                             </ul>
                         </div>
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
-                            <h4 className="text-xl font-bold leading-tight">Bachelor of Mechanical Engineering</h4>
+                            <h4 className="text-xl font-bold leading-tight">Bachelor of Mechanical Engineering (Level 7)</h4>
                         </div>
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
                             <h4 className="text-xl font-bold leading-tight">CAD Design</h4>
