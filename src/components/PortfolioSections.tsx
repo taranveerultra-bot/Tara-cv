@@ -256,7 +256,11 @@ export const AboutSection = () => (
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
                             <h4 className="text-xl font-bold leading-tight">Bachelor of Mechanical Engineering</h4>
                             <p className="mt-1 text-sm font-semibold">IIU</p>
-                            <p className="mt-3 text-sm">CAD design and programming</p>
+                            <p className="mt-3 text-sm">Programming</p>
+                        </div>
+                        <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
+                            <h4 className="text-xl font-bold leading-tight">CAD Design</h4>
+                            <p className="mt-1 text-sm font-semibold">Ara Institute of Canterbury, Christchurch</p>
                         </div>
                     </section>
                     <div className="mt-6 max-w-md space-y-4">
