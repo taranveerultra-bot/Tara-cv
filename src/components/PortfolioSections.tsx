@@ -224,8 +224,25 @@ export const AboutSection = () => (
                             Qualifications and studies
                         </h3>
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
-                            <h4 className="text-xl font-bold leading-tight">Management studies (Level 7)</h4>
-                            <p className="mt-1 text-sm font-semibold">Ara Institute of Canterbury, Christchurch</p>
+                            <div className="flex items-start gap-3">
+                                <Link
+                                    href="https://www.ara.ac.nz/"
+                                    className="shrink-0 rounded-lg bg-[#00565c] p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                                >
+                                    <Image
+                                        src="/images/ara-logo.png"
+                                        alt="Ara Institute of Canterbury website"
+                                        width={432}
+                                        height={174}
+                                        sizes="88px"
+                                        className="h-auto w-[88px]"
+                                    />
+                                </Link>
+                                <div>
+                                    <h4 className="text-xl font-bold leading-tight">Management studies (Level 7)</h4>
+                                    <p className="mt-1 text-sm font-semibold">Ara Institute of Canterbury, Christchurch</p>
+                                </div>
+                            </div>
                             <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
                                 <li>Operations Management</li>
                                 <li>Production Management</li>
