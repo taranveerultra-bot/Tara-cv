@@ -213,16 +213,35 @@ export const AboutSection = () => (
                             <dd className="mt-1 font-semibold text-secondary">Auckland, New Zealand</dd>
                         </div>
                         <div className="py-4">
-                            <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-secondary/70">Education</dt>
-                            <dd className="mt-1 font-semibold text-secondary">Studied in Christchurch</dd>
-                        </div>
-                        <div className="py-4">
                             <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-secondary/70">Local experience</dt>
                             <dd className="mt-1 font-semibold leading-relaxed text-secondary">
                                 More than a decade across New Zealand
                             </dd>
                         </div>
                     </dl>
+                    <section id="qualifications" aria-labelledby="qualifications-heading" className="mt-6 max-w-md space-y-4 text-secondary">
+                        <h3 id="qualifications-heading" className="text-2xl font-extrabold leading-tight">
+                            Qualifications and studies
+                        </h3>
+                        <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
+                            <h4 className="text-xl font-bold leading-tight">Management studies (Level 7)</h4>
+                            <p className="mt-1 text-sm font-semibold">Ara Institute of Canterbury, Christchurch</p>
+                            <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
+                                <li>Operations Management</li>
+                                <li>Production Management</li>
+                                <li>Project Management</li>
+                                <li>Product Development</li>
+                                <li>Resource Integration Management</li>
+                                <li>Preparation for Work Placement</li>
+                                <li>Industry Project</li>
+                            </ul>
+                        </div>
+                        <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
+                            <h4 className="text-xl font-bold leading-tight">Bachelor of Mechanical Engineering</h4>
+                            <p className="mt-1 text-sm font-semibold">IIU</p>
+                            <p className="mt-3 text-sm">CAD design and programming</p>
+                        </div>
+                    </section>
                     <div className="mt-6 max-w-md space-y-4">
                         {certifications.map((certification) => (
                             <article
