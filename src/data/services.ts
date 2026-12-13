@@ -36,4 +36,11 @@ export const services: IService[] = [
         icon: "local",
         deliverables: ["Local search", "Reviews", "Brand trust"],
     },
+    {
+        title: "Offline customer acquisition",
+        description:
+            "I look at how customers hear about a business in their community. I focus on making referrals easy, building local partnerships and following up on enquiries. Tracking where each enquiry came from helps me see what is worth doing again.",
+        icon: "local",
+        deliverables: ["Customer referrals", "Local partnerships", "Direct outreach"],
+    },
 ];
