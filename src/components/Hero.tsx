@@ -1,6 +1,8 @@
 import Image from "next/image";
-import { HiArrowDown } from "react-icons/hi2";
+import Link from "next/link";
+import { HiArrowDown, HiArrowUpRight } from "react-icons/hi2";
 
+import { generativeAiInsight } from "@/data/insights";
 import Container from "./Container";
 
 const Hero = () => (
@@ -42,6 +44,13 @@ const Hero = () => (
                             Get in touch
                         </a>
                     </div>
+                    <Link
+                        href={`/insights/${generativeAiInsight.slug}`}
+                        className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold underline decoration-foreground/35 underline-offset-4 hover:decoration-foreground"
+                    >
+                        Latest insight · Generative AI for Business
+                        <HiArrowUpRight aria-hidden="true" className="shrink-0" />
+                    </Link>
                 </div>
 
                 <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2.5rem] border border-black/15 bg-black shadow-[0_30px_80px_rgba(0,0,0,0.18)]">

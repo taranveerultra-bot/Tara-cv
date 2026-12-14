@@ -37,7 +37,7 @@ const Header = () => {
                         </span>
                     </a>
 
-                    <ul className="hidden items-center gap-7 md:flex">
+                    <ul className="hidden items-center gap-7 lg:flex">
                         {headerMenuItems.map((item) => (
                             <li key={item.text}>
                                 <a
@@ -48,19 +48,28 @@ const Header = () => {
                                 </a>
                             </li>
                         ))}
+                        <li>
+                            <a href="/insights" className="text-base font-semibold text-foreground-accent transition-colors hover:text-foreground">
+                                Insights
+                            </a>
+                        </li>
                     </ul>
 
                     <a
                         href="/#contact"
-                        className="hidden min-h-12 items-center gap-2 rounded-full bg-foreground px-7 py-3 text-base font-semibold text-white transition hover:bg-secondary md:flex"
+                        className="hidden min-h-12 items-center gap-2 rounded-full bg-foreground px-7 py-3 text-base font-semibold text-white transition hover:bg-secondary lg:flex"
                     >
                         Say hello
+                    </a>
+
+                    <a href="/insights" className="ml-auto mr-4 text-sm font-semibold text-foreground lg:hidden">
+                        Insights
                     </a>
 
                     <button
                         onClick={() => setIsOpen((open) => !open)}
                         type="button"
-                        className="grid h-10 w-10 place-items-center rounded-full bg-primary text-black md:hidden"
+                        className="grid h-10 w-10 place-items-center rounded-full bg-primary text-black lg:hidden"
                         aria-controls="mobile-menu"
                         aria-expanded={isOpen}
                     >
@@ -75,7 +84,7 @@ const Header = () => {
             </Container>
 
             {isOpen && (
-                <div id="mobile-menu" className="border-b bg-white px-6 pb-6 shadow-lg md:hidden">
+                <div id="mobile-menu" className="border-b bg-white px-6 pb-6 shadow-lg lg:hidden">
                     <ul className="space-y-1">
                         {headerMenuItems.map((item) => (
                             <li key={item.text}>

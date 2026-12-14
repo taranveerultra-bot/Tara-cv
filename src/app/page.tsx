@@ -1,5 +1,6 @@
 import CTA from "@/components/CTA";
 import Hero from "@/components/Hero";
+import RecentInsights from "@/components/RecentInsights";
 import TigerInterlude from "@/components/TigerInterlude";
 import ToolsMarquee from "@/components/ToolsMarquee";
 import {
@@ -21,6 +22,7 @@ const HomePage = () => (
         <WhatIThinkSection />
         <TigerInterlude />
         <CTA />
+        <RecentInsights />
     </>
 );
 
