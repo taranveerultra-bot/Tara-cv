@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import type { ReactNode } from "react";
-import { HiArrowLeft } from "react-icons/hi2";
 
 import Container from "@/components/Container";
 import { generativeAiInsight } from "@/data/insights";
 
-const { slug, eyebrow, title, summary } = generativeAiInsight;
+const { slug, title, summary } = generativeAiInsight;
 
 export const metadata: Metadata = {
     title,
@@ -80,15 +78,10 @@ const caseStudies = [
 export default function GenerativeAiForBusinessPage() {
     return (
         <article>
-            <header className="bg-primary pb-14 pt-32 sm:pb-20 sm:pt-40">
+            <header className="bg-primary pb-12 pt-28 sm:pb-16 sm:pt-36">
                 <Container>
-                    <Link href="/insights" className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.14em] hover:underline">
-                        <HiArrowLeft aria-hidden="true" /> All insights
-                    </Link>
-                    <p className="mt-8 text-sm font-bold uppercase tracking-[0.14em]">{eyebrow}</p>
-                    <h1 className="mt-4 max-w-5xl text-balance text-4xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">{title}</h1>
-                    <p className="mt-6 max-w-3xl text-lg leading-relaxed sm:text-xl">{summary}</p>
-                    <p className="mt-5 font-semibold">By Taran Veer</p>
+                    <h1 className="max-w-5xl text-balance text-4xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">{title}</h1>
+                    <p className="mt-4 font-semibold">By Taran</p>
                 </Container>
             </header>
 
