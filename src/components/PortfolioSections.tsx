@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { HiChevronDown } from "react-icons/hi2";
 import { SiFacebook, SiInstagram, SiMeta, SiX } from "react-icons/si";
 
 import AiVideoSample, { featuredAiVideoId } from "./AiVideoSample";
@@ -234,9 +235,18 @@ export const AboutSection = () => (
                                 <li>Industry Project</li>
                             </ul>
                         </div>
-                        <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
-                            <h4 className="text-xl font-bold leading-tight">Bachelor of Mechanical Engineering (Level 7)</h4>
-                        </div>
+                        <details className="group rounded-[2rem] border border-black/20 bg-white/70">
+                            <summary className="cursor-pointer list-none rounded-[2rem] p-5 hover:bg-white/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
+                                <h4 className="flex items-center justify-between gap-3 text-xl font-bold leading-tight">
+                                    <span>Bachelor of Mechanical Engineering (Level 7)</span>
+                                    <HiChevronDown aria-hidden="true" className="h-5 w-5 shrink-0 group-open:rotate-180" />
+                                </h4>
+                            </summary>
+                            <div className="space-y-3 px-5 pb-5 text-sm leading-relaxed">
+                                <p>I studied mechanical engineering at Level 7 and spent about seven years in the field before changing careers. I started on the shop floor, packing orders and working in warehouses, then moved into welding, fabrication and machining.</p>
+                                <p>At Vulcan Stainless in New Zealand, I worked with a range of machines and took on quality control. Starting on the floor taught me how a job comes together and what it takes to get it right.</p>
+                            </div>
+                        </details>
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
                             <h4 className="text-xl font-bold leading-tight">CAD Design</h4>
                         </div>
