@@ -101,7 +101,7 @@ const businessCases = [
     {
         title: "Tourism and hospitality — Olivia at Great Barrier Resorts",
         application: "The resort uses generated visuals and virtual tours to show prospective guests what a stay might look like. Its voice and text concierge handles routine guest questions, checks bookings, helps plan outings and passes complex requests to staff. A separate pricing adviser compares occupancy, local events and competitors’ rates.",
-        judgment: "Check that promotional images show amenities guests can actually book. The course describes positive results from the concierge after testing and refinements. The pricing adviser is still a trial in the case study, with Olivia checking the evidence before changing rates.",
+        judgment: "Check that promotional images show amenities guests can actually book. Olivia can test the concierge on common requests, refine it based on guest feedback and check the pricing adviser’s evidence before changing rates.",
     },
     {
         title: "Catering — Ethan at Gourmet Delights",
@@ -192,22 +192,22 @@ export default function MultimodalAiForBusinessPage() {
                         </figure>
                         <h3 className="text-2xl font-bold text-secondary">What changes when you use the same prompt?</h3>
                         <ul className="list-disc space-y-3 pl-6">
-                            <li><strong>The running cheetah.</strong> In the course examples, Midjourney showed a sharp spotted coat on a dirt path, Stable Diffusion softened the background to suggest speed, ChatGPT showed a low sprint and rising dust, and Nano Banana gave more space to the savanna. Pick the picture that draws attention to the part your audience needs to see.</li>
+                            <li><strong>The running cheetah.</strong> Midjourney showed a sharp spotted coat on a dirt path, Stable Diffusion softened the background to suggest speed, ChatGPT showed a low sprint and rising dust, and Nano Banana gave more space to the savanna. Pick the picture that draws attention to the part your audience needs to see.</li>
                             <li><strong>Milk poured into coffee.</strong> Midjourney added foam and warm studio light, Stable Diffusion included a jug and beans, and ChatGPT kept the scene simpler. If the swirl is the subject, extra props can compete with it.</li>
                             <li><strong>Quilted red leather.</strong> The prompt asked for both flat vector art and realistic photography. The examples leaned toward texture and realistic detail. If you need a seamless print, check that the edges join when the image is tiled.</li>
-                            <li><strong>A view of the ocean.</strong> The course prompt describes a person at a distance and sunlight on the water. Add a wide shot and place the person small in the frame if you want the reflection to stand out.</li>
+                            <li><strong>A view of the ocean.</strong> Imagine a person standing in the distance with sunlight reflecting on the water. Ask for a wide shot with the person small in the frame if you want the reflection to stand out.</li>
                         </ul>
                         <figure className="grid items-center gap-4 rounded-2xl border border-secondary/20 bg-white/70 p-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] sm:p-6">
                             <Image className="w-full rounded-xl" src="/images/course-labradoodle-prompt.webp" alt="A sharp labradoodle against an orange background with flying dog treats and softer treats in the foreground" width={1024} height={1024} sizes="(min-width: 940px) 360px, (min-width: 640px) 40vw, calc(100vw - 72px)" />
                             <figcaption>
                                 <strong className="text-secondary">Where should the viewer look?</strong>
-                                <p className="mt-2">In this course example, the prompt asks for a sharp dog and softer treats near the camera. The sharp fur draws your eye to the dog, and the softer treats make the scene feel deeper. Some treats also have motion blur. If you want them to look more frozen, change that part of the prompt and keep the rest the same.</p>
+                                <p className="mt-2">The prompt asks for a sharp dog and softer treats near the camera. The sharp fur draws your eye to the dog, and the softer treats make the scene feel deeper. Some treats also have motion blur. If you want them to look more frozen, change that part of the prompt and keep the rest the same.</p>
                             </figcaption>
                         </figure>
-                        <p>To try the course activity, give two image tools the same brief for a fictional restaurant logo. Compare spelling, whether it fits the brief and whether it stays readable at a small size. Repeat with another sample before deciding which tool fits the job.</p>
+                        <p>Give two image tools the same brief for a fictional restaurant logo. Compare spelling, whether it fits the brief and whether it stays readable at a small size. Repeat with another sample before deciding which tool fits the job.</p>
                         <p>Voice generation turns a script into speech. Voice cloning uses a recording to make the voice sound like a particular person. Use your own voice or get the speaker’s permission. If someone who sounds familiar asks for a payment, verify it through a number or channel you already trust. For generated music, check the rights before using it in an ad.</p>
                         <p>A watermark is a hidden mark some tools add to audio so it can be checked later. A detection tool looks for that mark or signs that the recording was generated. Use those results as clues. To verify an unusual payment request, still contact the person through a known channel.</p>
-                        <h3 className="text-2xl font-bold text-secondary">Tools from the module</h3>
+                        <h3 className="text-2xl font-bold text-secondary">AI tools and what they do</h3>
                         <dl className="divide-y divide-secondary/15 rounded-2xl border border-secondary/20 px-5">
                             {tools.map(({ type, names, example }) => (
                                 <div key={type} className="grid gap-1 py-4 sm:grid-cols-[9rem_1fr] sm:gap-4">
@@ -219,7 +219,7 @@ export default function MultimodalAiForBusinessPage() {
                         <p>An <strong>open-weight model</strong> makes its learned settings available so you can run a suitable version on your own systems, subject to its licence. You get more control over where files are processed and take on the work of running it.</p>
                         <p>A <strong>world model</strong> responds as someone moves through a scene. Imagine practising how to read food labels in a virtual supermarket. Rather than following a fixed video, you choose an aisle and the view changes. Tools such as Genie are still experimental, so check how reliably the layout and details stay in place if you use one for a lesson.</p>
                         <p>These ideas also apply to education, product design and gaming. A teacher can illustrate a hard-to-picture idea, a designer can show an early concept before making a prototype, and a game team can explore characters and settings. In health education, generated images can illustrate example scenarios. Clinical decisions need validated tools and qualified oversight.</p>
-                        <p>One unusual course example used images to work with numbers. Researchers represented tabular data as an image, then used image processing to estimate missing values. That’s called <strong>imputation</strong>. Think of estimating a blank in a worksheet from the cells around it. The result is still an estimate and should be marked as such.</p>
+                        <p>Image processing can also help with numbers. In one research example, tabular data was represented as an image so an image model could estimate missing values. That’s called <strong>imputation</strong>. Think of estimating a blank in a worksheet from the cells around it. The result is still an estimate and should be marked as such.</p>
                     </section>
 
                     <section aria-labelledby="video-tools-heading" className="space-y-5 border-t border-secondary/20 pt-8">
@@ -287,7 +287,7 @@ export default function MultimodalAiForBusinessPage() {
 
                     <section aria-labelledby="cases-heading" className="space-y-5 border-t border-secondary/20 pt-8">
                         <h2 id="cases-heading" className="scroll-mt-24 text-3xl font-extrabold leading-tight text-secondary sm:text-4xl">Five industry case studies</h2>
-                        <p>These are teaching examples from the course. Across the five, the creative tool makes something people can see or hear, while the agent uses business information to move a task forward.</p>
+                        <p>These five illustrative case studies show how teams could use both kinds of AI. The creative tool makes something people can see or hear, while the agent uses business information to move a task forward.</p>
                         {businessCases.map(({ title: caseTitle, application, judgment }) => (
                             <div key={caseTitle} className="space-y-3 rounded-2xl border border-secondary/20 p-5 sm:p-6">
                                 <h3 className="text-2xl font-bold text-secondary">{caseTitle}</h3>
@@ -331,8 +331,8 @@ export default function MultimodalAiForBusinessPage() {
                             </dl>
                         </figure>
                         <p>Count mistakes and missed handoffs alongside time saved. If the agent promises a price you never approved, the workflow needs a better check before it gets permission to send anything. A reviewer should see the facts the draft used and be able to approve, change or stop the next action.</p>
-                        <h3 className="text-2xl font-bold text-secondary">Two more designs from the course</h3>
-                        <p><strong>Weekly learning report.</strong> Collect learner activity every Friday, organise it by course and chart completion, time spent and quiz results in Excel or Power BI. Compare with earlier weeks and flag unusual changes. A person reviews the report before sending it, with access to individual learner data limited.</p>
+                        <h3 className="text-2xl font-bold text-secondary">Two more ways to use agents</h3>
+                        <p><strong>Weekly learning report.</strong> Collect learner activity every Friday, organise it by training programme and chart completion, time spent and quiz results in Excel or Power BI. Compare with earlier weeks and flag unusual changes. A person reviews the report before sending it, with access to individual learner data limited.</p>
                         <p><strong>Project progress report.</strong> Read project boards such as Jira, Trello or Asana. Highlight blocked work, upcoming deadlines and completed tasks so a project manager can prepare for a stakeholder meeting. Use past risk notes for context. The agent can suggest who to follow up with, while changes to task status require approval.</p>
                         <p>Both examples keep a weekly routine. The enquiry agent starts when a customer writes in. Pick a workflow you perform often enough to measure, then use a few test cases in Zapier, Make or Copilot Studio before giving it access to live work.</p>
                     </section>

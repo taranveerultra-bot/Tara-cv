@@ -15,7 +15,7 @@ export const generativeAiInsight: Insight = {
 export const multimodalAiInsight: Insight = {
     slug: "multimodal-and-agentic-ai-for-business",
     eyebrow: "AI and business operations",
-    title: "Multimodal and Agentic AI for Business, in Plain English",
+    title: "Multimodal and Agentic AI for Business",
     summary: "See how AI creates images, video and voice, how agents get work done, and when a person should step in.",
 };
 
