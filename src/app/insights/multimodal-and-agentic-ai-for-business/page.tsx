@@ -39,8 +39,6 @@ const modelScreenshots = [
         height: 622,
         alt: "Stability AI’s Stable Diffusion 3.5 page showing a blue coffee mug on a yellow background",
         description: "An image model from Stability AI. Give it a description and it can create a still picture, such as a blue mug on a yellow background. Stability AI also offers ways to run the model on your own infrastructure, subject to its licence.",
-        source: "https://stability.ai/stable-image",
-        sourceLabel: "Stability AI model page",
     },
     {
         title: "FLUX and Flux1 AI",
@@ -49,8 +47,6 @@ const modelScreenshots = [
         height: 632,
         alt: "The Flux1 AI browser interface listing FLUX image creation and editing options",
         description: "FLUX is a family of image models developed by Black Forest Labs. Flux1 AI is the browser service shown here. You can type a prompt or upload an image, and the service runs the model for you. If you want to run a version yourself, check the licence for that version.",
-        source: "https://flux1.ai/",
-        sourceLabel: "Flux1 AI browser service",
     },
     {
         title: "Google DeepMind’s Genie 4",
@@ -59,8 +55,6 @@ const modelScreenshots = [
         height: 677,
         alt: "Google DeepMind’s Genie 4 page showing a scene framed from inside a car",
         description: "Genie 4 is a world model. Project Genie is the browser experience for using it. If you describe a café and move toward the window, the model generates the next view as you move. That is different from replaying a fixed clip.",
-        source: "https://deepmind.google/models/genie/",
-        sourceLabel: "Google DeepMind model page",
     },
 ];
 
@@ -69,31 +63,26 @@ const videoTools = [
         name: "Higgsfield Cinema Studio",
         use: "Control the camera move",
         example: "Start with a product photo and try a slow camera push toward it, or an orbit around it. This is useful when you already have a clear idea of how the shot should move.",
-        source: "https://higgsfield.ai/cinematic-video-generator",
     },
     {
         name: "Google DeepMind’s Veo",
         use: "Make a scene with sound",
         example: "Describe a busy café and the sounds you want, such as low conversation and cups clinking. Veo can generate the video and its audio together.",
-        source: "https://deepmind.google/models/veo/",
     },
     {
         name: "ByteDance Seedance 2.5",
         use: "Guide a clip with several references",
         example: "Use a product photo to show what should appear, a short video to show the movement, and an audio reference to set the pace. The model can work with these different inputs in one video brief.",
-        source: "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
     },
     {
         name: "Kling Motion Control",
         use: "Use movement from a reference video",
         example: "Start with an illustrated mascot and a short video of a wave you’ve recorded. Use the clip as a guide for how the mascot should move.",
-        source: "https://fal.ai/models/fal-ai/kling-video/v3/pro/motion-control",
     },
     {
         name: "Luma Dream Machine’s Ray3 Modify",
         use: "Change footage you already have",
         example: "Start with a clip you’ve filmed and try different lighting or a new setting while using the original footage to guide the movement and timing.",
-        source: "https://lumalabs.ai/news/ray3-modify",
     },
 ];
 
@@ -216,10 +205,6 @@ export default function MultimodalAiForBusinessPage() {
                         </figure>
                         <p>To try the course activity, give two image tools the same brief for a fictional restaurant logo. Compare spelling, whether it fits the brief and whether it stays readable at a small size. Repeat with another sample before deciding which tool fits the job.</p>
                         <p>Voice generation turns a script into speech. Voice cloning uses a recording to make the voice sound like a particular person. Use your own voice or get the speaker’s permission. If someone who sounds familiar asks for a payment, verify it through a number or channel you already trust. For generated music, check the rights before using it in an ad.</p>
-                        <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
-                            <a className="underline underline-offset-4" href="https://consumer.ftc.gov/consumer-alerts/2024/04/fighting-back-against-harmful-voice-cloning">FTC guidance on voice cloning</a>
-                            <a className="underline underline-offset-4" href="https://help.suno.com/en/articles/2410177">Suno commercial-use guidance</a>
-                        </p>
                         <p>A watermark is a hidden mark some tools add to audio so it can be checked later. A detection tool looks for that mark or signs that the recording was generated. Use those results as clues. To verify an unusual payment request, still contact the person through a known channel.</p>
                         <h3 className="text-2xl font-bold text-secondary">Tools from the module</h3>
                         <dl className="divide-y divide-secondary/15 rounded-2xl border border-secondary/20 px-5">
@@ -231,7 +216,6 @@ export default function MultimodalAiForBusinessPage() {
                             ))}
                         </dl>
                         <p>An <strong>open-weight model</strong> makes its learned settings available so you can run a suitable version on your own systems, subject to its licence. You get more control over where files are processed and take on the work of running it.</p>
-                        <p className="text-sm"><a className="underline underline-offset-4" href="https://github.com/black-forest-labs/flux">FLUX model and licence examples</a></p>
                         <p>A <strong>world model</strong> responds as someone moves through a scene. Imagine practising how to read food labels in a virtual supermarket. Rather than following a fixed video, you choose an aisle and the view changes. Tools such as Genie are still experimental, so check how reliably the layout and details stay in place if you use one for a lesson.</p>
                         <p>These ideas also apply to education, product design and gaming. A teacher can illustrate a hard-to-picture idea, a designer can show an early concept before making a prototype, and a game team can explore characters and settings. In health education, generated images can illustrate example scenarios. Clinical decisions need validated tools and qualified oversight.</p>
                         <p>One unusual course example used images to work with numbers. Researchers represented tabular data as an image, then used image processing to estimate missing values. That’s called <strong>imputation</strong>. Think of estimating a blank in a worksheet from the cells around it. The result is still an estimate and should be marked as such.</p>
@@ -241,12 +225,11 @@ export default function MultimodalAiForBusinessPage() {
                         <h2 id="video-tools-heading" className="scroll-mt-24 text-3xl font-extrabold leading-tight text-secondary sm:text-4xl">Higgsfield and newer AI video tools</h2>
                         <p>Start with what you already have. A written idea can become a short scene. A still photo can be animated. A clip you’ve already filmed can be edited. These tools overlap, so pick the one that gives you control over the part you care about most.</p>
                         <div className="grid gap-4 sm:grid-cols-2">
-                            {videoTools.map(({ name, use, example, source }) => (
+                            {videoTools.map(({ name, use, example }) => (
                                 <div key={name} className="space-y-2 rounded-2xl border border-secondary/20 p-5">
                                     <h3 className="text-xl font-bold text-secondary">{name}</h3>
                                     <p className="font-semibold text-secondary">{use}</p>
                                     <p>{example}</p>
-                                    <a href={source} className="inline-block text-sm font-semibold underline underline-offset-4">{name} documentation</a>
                                 </div>
                             ))}
                         </div>
@@ -258,13 +241,12 @@ export default function MultimodalAiForBusinessPage() {
                     <section aria-labelledby="models-heading" className="space-y-5 border-t border-secondary/20 pt-8">
                         <h2 id="models-heading" className="scroll-mt-24 text-3xl font-extrabold leading-tight text-secondary sm:text-4xl">What the tools look like</h2>
                         <p>A model is the system that makes the result. An app is where you use it. These screenshots show an image model, a website that runs image models and a model that makes an interactive scene.</p>
-                        {modelScreenshots.map(({ title: modelTitle, image, width, height, alt, description, source, sourceLabel }) => (
+                        {modelScreenshots.map(({ title: modelTitle, image, width, height, alt, description }) => (
                             <figure key={image} className="overflow-hidden rounded-2xl border border-secondary/20 bg-white/80">
                                 <Image className="mx-auto block h-auto max-w-full border-b border-secondary/15" src={image} alt={alt} width={width} height={height} sizes="(min-width: 940px) 896px, calc(100vw - 40px)" />
                                 <figcaption className="space-y-2 p-5 sm:p-6">
                                     <h3 className="text-2xl font-bold text-secondary">{modelTitle}</h3>
                                     <p>{description}</p>
-                                    <a href={source} className="inline-block text-sm font-semibold underline underline-offset-4">{sourceLabel}</a>
                                 </figcaption>
                             </figure>
                         ))}
@@ -275,7 +257,7 @@ export default function MultimodalAiForBusinessPage() {
                         <h2 id="agent-heading" className="scroll-mt-24 text-3xl font-extrabold leading-tight text-secondary sm:text-4xl">What an agent does after you ask</h2>
                         <p>A guest asks for a room on Friday. A basic chatbot can explain check-in times. An agent can look up live availability, offer a room and, if its rules allow, confirm a booking. If the guest needs an accessibility feature it can’t verify, it can pass the request to reception.</p>
                         <figure>
-                            <Image className="w-full rounded-2xl" src="/images/ai-hotel-reception.webp" alt="A hotel receptionist checking a request on a laptop beside the front desk phone" width={1200} height={800} sizes="(min-width: 940px) 896px, calc(100vw - 40px)" />
+                            <Image className="w-full rounded-2xl" src="/images/ai-hotel-check-in.webp" alt="A receptionist checking a guest’s booking on a laptop, with key cards on the desk and luggage beside the guest" width={1200} height={800} sizes="(min-width: 940px) 896px, calc(100vw - 40px)" />
                             <figcaption className="mt-2 text-sm">A person can take over when a guest’s request needs a closer look. AI-generated illustration.</figcaption>
                         </figure>
                         <figure className="rounded-2xl border border-secondary/20 bg-primary/25 p-5">
@@ -291,7 +273,6 @@ export default function MultimodalAiForBusinessPage() {
                             <p className="mt-3 text-sm">If the guest changes the date, the agent checks again and starts a new pass.</p>
                         </figure>
                         <p>Give the agent a clear <strong>goal</strong>, the <strong>tools</strong> it needs, instructions for how to <strong>choose a next step</strong>, <strong>memory</strong> for useful context and <strong>guardrails</strong> that limit what it can do. For example, keep track of who already replied so it doesn’t send two follow-ups. Let it check availability, but make it wait for a person to approve a refund.</p>
-                        <p className="text-sm"><a className="underline underline-offset-4" href="https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/">OpenAI’s guide to building agents</a></p>
                         <p>A <strong>copilot</strong> helps a staff member draft a response. A <strong>fixed automation</strong> follows a set rule, such as sending a tracking link when an order ships. An <strong>agent</strong> can choose a different step when tracking goes missing or an order is delayed. It checks what happened before deciding whether to continue.</p>
                         <p>For a live voice agent, <strong>latency</strong> is the pause before the reply starts. The voice may render quickly, but the customer still waits if the system takes time to recognise their words or check the calendar. If the caller interrupts to change the date, the agent needs to stop speaking and use the new request.</p>
                         <p>The business value depends on the work. Support teams can measure time to a correct reply. Sales teams can track how promptly qualified enquiries are followed up. Operations teams can count stock or scheduling problems spotted early. HR can use agents to coordinate interviews and onboarding, and finance can use them to flag mismatched expenses for review.</p>
