@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { HiArrowDown, HiArrowUpRight } from "react-icons/hi2";
 
-import { generativeAiInsight } from "@/data/insights";
+import { multimodalAiInsight } from "@/data/insights";
 import Container from "./Container";
 
 const Hero = () => (
@@ -45,10 +45,10 @@ const Hero = () => (
                         </a>
                     </div>
                     <Link
-                        href={`/insights/${generativeAiInsight.slug}`}
+                        href={`/insights/${multimodalAiInsight.slug}`}
                         className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold underline decoration-foreground/35 underline-offset-4 hover:decoration-foreground"
                     >
-                        Latest insight · Generative AI for Business
+                        Latest insight · Multimodal and Agentic AI
                         <HiArrowUpRight aria-hidden="true" className="shrink-0" />
                     </Link>
                 </div>
