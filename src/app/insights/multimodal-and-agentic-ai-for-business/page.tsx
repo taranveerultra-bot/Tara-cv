@@ -64,6 +64,39 @@ const modelScreenshots = [
     },
 ];
 
+const videoTools = [
+    {
+        name: "Higgsfield Cinema Studio",
+        use: "Control the camera move",
+        example: "Start with a product photo and try a slow camera push toward it, or an orbit around it. This is useful when you already have a clear idea of how the shot should move.",
+        source: "https://higgsfield.ai/cinematic-video-generator",
+    },
+    {
+        name: "Google DeepMind’s Veo",
+        use: "Make a scene with sound",
+        example: "Describe a busy café and the sounds you want, such as low conversation and cups clinking. Veo can generate the video and its audio together.",
+        source: "https://deepmind.google/models/veo/",
+    },
+    {
+        name: "ByteDance Seedance 2.5",
+        use: "Guide a clip with several references",
+        example: "Use a product photo to show what should appear, a short video to show the movement, and an audio reference to set the pace. The model can work with these different inputs in one video brief.",
+        source: "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    },
+    {
+        name: "Kling Motion Control",
+        use: "Use movement from a reference video",
+        example: "Start with an illustrated mascot and a short video of a wave you’ve recorded. Use the clip as a guide for how the mascot should move.",
+        source: "https://fal.ai/models/fal-ai/kling-video/v3/pro/motion-control",
+    },
+    {
+        name: "Luma Dream Machine’s Ray3 Modify",
+        use: "Change footage you already have",
+        example: "Start with a clip you’ve filmed and try different lighting or a new setting while using the original footage to guide the movement and timing.",
+        source: "https://lumalabs.ai/news/ray3-modify",
+    },
+];
+
 const businessCases = [
     {
         title: "Art gallery — Mia at ArtVista Gallery",
@@ -106,6 +139,7 @@ const riskChecks = [
 
 const contents = [
     ["creative-heading", "Images, video and voice"],
+    ["video-tools-heading", "Higgsfield and newer video tools"],
     ["models-heading", "Model screenshots and examples"],
     ["agent-heading", "How agents work"],
     ["cases-heading", "Five industry case studies"],
@@ -201,6 +235,24 @@ export default function MultimodalAiForBusinessPage() {
                         <p>A <strong>world model</strong> responds as someone moves through a scene. Imagine practising how to read food labels in a virtual supermarket. Rather than following a fixed video, you choose an aisle and the view changes. Tools such as Genie are still experimental, so check how reliably the layout and details stay in place if you use one for a lesson.</p>
                         <p>These ideas also apply to education, product design and gaming. A teacher can illustrate a hard-to-picture idea, a designer can show an early concept before making a prototype, and a game team can explore characters and settings. In health education, generated images can illustrate example scenarios. Clinical decisions need validated tools and qualified oversight.</p>
                         <p>One unusual course example used images to work with numbers. Researchers represented tabular data as an image, then used image processing to estimate missing values. That’s called <strong>imputation</strong>. Think of estimating a blank in a worksheet from the cells around it. The result is still an estimate and should be marked as such.</p>
+                    </section>
+
+                    <section aria-labelledby="video-tools-heading" className="space-y-5 border-t border-secondary/20 pt-8">
+                        <h2 id="video-tools-heading" className="scroll-mt-24 text-3xl font-extrabold leading-tight text-secondary sm:text-4xl">Higgsfield and newer AI video tools</h2>
+                        <p>Start with what you already have. A written idea can become a short scene. A still photo can be animated. A clip you’ve already filmed can be edited. These tools overlap, so pick the one that gives you control over the part you care about most.</p>
+                        <div className="grid gap-4 sm:grid-cols-2">
+                            {videoTools.map(({ name, use, example, source }) => (
+                                <div key={name} className="space-y-2 rounded-2xl border border-secondary/20 p-5">
+                                    <h3 className="text-xl font-bold text-secondary">{name}</h3>
+                                    <p className="font-semibold text-secondary">{use}</p>
+                                    <p>{example}</p>
+                                    <a href={source} className="inline-block text-sm font-semibold underline underline-offset-4">{name} documentation</a>
+                                </div>
+                            ))}
+                        </div>
+                        <h3 className="text-2xl font-bold text-secondary">Try the same short brief in two tools</h3>
+                        <p>Use the green mug from the examples above. Start with one product photo and ask for a slow push in, soft daylight and a steady mug. Keep the brief and frame shape the same in both tools. When you compare the clips, check whether the handle and colour stay the same, whether the camera move feels smooth, and how much editing you’d need before publishing.</p>
+                        <p>If you’re testing a storyboard, a rough clip may be enough. If you’re publishing a product ad, review the result against the real product, including any label, shape or colour that changes between frames.</p>
                     </section>
 
                     <section aria-labelledby="models-heading" className="space-y-5 border-t border-secondary/20 pt-8">
