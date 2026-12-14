@@ -88,7 +88,7 @@ export default function GenerativeAiForBusinessPage() {
             <Container className="py-12 sm:py-20">
                 <div className="mx-auto max-w-4xl space-y-12">
                     <p className="text-xl leading-relaxed text-foreground-accent">
-                        A useful place to start with generative AI is a task you already understand. Think about the time spent turning a customer enquiry into a useful reply, writing the first draft of a campaign or finding the right clause in a contract. Pick one task, decide what a good result looks like and measure how much review the output needs. That is the approach I took away from studying generative AI at TAFE NSW.
+                        A useful place to start with generative AI is a task you already understand. Think about the time spent turning a customer enquiry into a useful reply, writing the first draft of a campaign or finding the right clause in a contract. Pick one task, decide what a good result looks like and measure how much review the output needs.
                     </p>
                     <nav aria-label="In this article" className="rounded-2xl border border-secondary/20 p-5 sm:p-6">
                         <h2 className="font-bold">In this article</h2>
@@ -147,7 +147,7 @@ export default function GenerativeAiForBusinessPage() {
                     </ArticleSection>
 
                     <ArticleSection topic={topics[3]}>
-                        <p>These examples use educational personas from my TAFE NSW course notes. The workflows show how each idea could work in practice. They describe hypothetical implementations and outcomes.</p>
+                        <p>These six illustrative scenarios show how AI could fit into everyday business workflows.</p>
                         <div className="grid gap-4 md:grid-cols-2">
                             {caseStudies.map(({ title, text }) => (
                                 <section key={title} className="rounded-2xl border border-secondary/20 p-5 sm:p-6">
@@ -173,9 +173,6 @@ export default function GenerativeAiForBusinessPage() {
                         <p>Start with one workflow that happens often enough to measure. Compare the time spent, quality and number of revisions before and after the trial. Use those results to decide where AI is worth keeping and where people need a different process.</p>
                     </ArticleSection>
 
-                    <footer className="border-t border-secondary/20 pt-6 text-sm leading-relaxed text-foreground-accent">
-                        Based on my notes from TAFE NSW’s Generative AI and its Business Applications course, including Fundamental Concepts of Generative AI and Text-based Generative AI for Business.
-                    </footer>
                 </div>
             </Container>
         </article>
