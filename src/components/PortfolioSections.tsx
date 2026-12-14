@@ -261,8 +261,7 @@ export const AboutSection = () => (
                         </div>
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
                             <h4 className="text-xl font-bold leading-tight">Generative AI and its Business Applications</h4>
-                            <p className="mt-1 text-sm font-semibold">TAFE NSW, Australia</p>
-                            <p className="mt-2 text-sm">Microskill course · In progress</p>
+                            <p className="mt-1 text-lg font-semibold">TAFE NSW, Australia</p>
                         </div>
                     </section>
                     <div className="mt-6 max-w-md space-y-4">
