@@ -19,7 +19,15 @@ export const multimodalAiInsight: Insight = {
     summary: "See how AI creates images, video and voice, how agents get work done, and when a person should step in.",
 };
 
+export const responsibleAiInsight: Insight = {
+    slug: "using-generative-ai-responsibly-in-business",
+    eyebrow: "AI and business operations",
+    title: "Using Generative AI Responsibly in Business",
+    summary: "How businesses can use generative AI creatively while protecting private data, respecting copyright, and checking for bias, errors and misleading content.",
+};
+
 export const insights: Insight[] = [
+    responsibleAiInsight,
     multimodalAiInsight,
     generativeAiInsight,
     {
