@@ -260,13 +260,12 @@ export default function MultimodalAiForBusinessPage() {
                             <Image className="w-full rounded-2xl" src="/images/ai-hotel-check-in.webp" alt="A receptionist checking a guest’s booking on a laptop, with key cards on the desk and luggage beside the guest" width={1200} height={800} sizes="(min-width: 940px) 896px, calc(100vw - 40px)" />
                             <figcaption className="mt-2 text-sm">A person can take over when a guest’s request needs a closer look. AI-generated illustration.</figcaption>
                         </figure>
-                        <figure className="rounded-2xl border border-secondary/20 bg-primary/25 p-5">
+                        <figure className="border-y border-secondary/20 py-5">
                             <figcaption className="font-bold text-secondary">The OODA loop in a booking enquiry</figcaption>
-                            <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                                {agentSteps.map(({ name, detail }, index) => (
-                                    <li key={name} className="rounded-xl border border-secondary/20 bg-white p-4">
-                                        <strong className="text-secondary">{index + 1}. {name}</strong>
-                                        <p className="mt-1 text-sm">{detail}</p>
+                            <ol className="mt-3 list-none space-y-2 text-base">
+                                {agentSteps.map(({ name, detail }) => (
+                                    <li key={name}>
+                                        <strong className="text-secondary">{name}.</strong>{" "}{detail}
                                     </li>
                                 ))}
                             </ol>
