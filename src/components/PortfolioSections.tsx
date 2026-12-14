@@ -60,7 +60,7 @@ export const ProjectsSection = () => (
         <Container>
             <Section
                 id="projects"
-                title="From mechanical engineering to digital marketing—10+ years of practical New Zealand experience."
+                title="Experience"
                 centered
                 compactTitle
             >
