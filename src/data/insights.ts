@@ -5,7 +5,15 @@ export interface Insight {
     summary: string;
 }
 
+export const generativeAiInsight: Insight = {
+    slug: "generative-ai-for-business",
+    eyebrow: "AI and business operations",
+    title: "Generative AI for Business: Practical Applications, Prompt Engineering and Case Studies",
+    summary: "How to write better prompts, ground answers in reliable sources and apply AI to everyday business workflows.",
+};
+
 export const insights: Insight[] = [
+    generativeAiInsight,
     {
         slug: "10-questions-before-we-speak",
         eyebrow: "Work and availability",
