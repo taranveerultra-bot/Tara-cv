@@ -31,6 +31,39 @@ const tools = [
     { type: "Live voice agents", names: "Cartesia Sonic, Retell AI and Dialora AI", example: "Generate speech quickly, manage a phone conversation or connect the call to a customer record." },
 ];
 
+const modelScreenshots = [
+    {
+        title: "Stable Diffusion 3.5",
+        image: "/images/course-stable-diffusion.webp",
+        width: 1255,
+        height: 622,
+        alt: "Stability AI’s Stable Diffusion 3.5 page showing a blue coffee mug on a yellow background",
+        description: "An image model from Stability AI. Give it a description and it can create a still picture, such as a blue mug on a yellow background. Stability AI also offers ways to run the model on your own infrastructure, subject to its licence.",
+        source: "https://stability.ai/stable-image",
+        sourceLabel: "Stability AI model page",
+    },
+    {
+        title: "FLUX and Flux1 AI",
+        image: "/images/course-flux1-ai.webp",
+        width: 736,
+        height: 632,
+        alt: "The Flux1 AI browser interface listing FLUX image creation and editing options",
+        description: "FLUX is a family of image models developed by Black Forest Labs. Flux1 AI is the browser service shown here. You can type a prompt or upload an image, and the service runs the model for you. If you want to run a version yourself, check the licence for that version.",
+        source: "https://flux1.ai/",
+        sourceLabel: "Flux1 AI browser service",
+    },
+    {
+        title: "Google DeepMind’s Genie 4",
+        image: "/images/course-genie-4.webp",
+        width: 1332,
+        height: 677,
+        alt: "Google DeepMind’s Genie 4 page showing a scene framed from inside a car",
+        description: "Genie 4 is a world model. Project Genie is the browser experience for using it. If you describe a café and move toward the window, the model generates the next view as you move. That is different from replaying a fixed clip.",
+        source: "https://deepmind.google/models/genie/",
+        sourceLabel: "Google DeepMind model page",
+    },
+];
+
 const businessCases = [
     {
         title: "Art gallery — Mia at ArtVista Gallery",
@@ -73,6 +106,7 @@ const riskChecks = [
 
 const contents = [
     ["creative-heading", "Images, video and voice"],
+    ["models-heading", "Model screenshots and examples"],
     ["agent-heading", "How agents work"],
     ["cases-heading", "Five industry case studies"],
     ["risks-heading", "Risks and human review"],
@@ -139,12 +173,20 @@ export default function MultimodalAiForBusinessPage() {
                             <li><strong>Quilted red leather.</strong> The prompt asked for both flat vector art and realistic photography. The examples leaned toward texture and realistic detail. If you need a seamless print, check that the edges join when the image is tiled.</li>
                             <li><strong>A view of the ocean.</strong> The course prompt describes a person at a distance and sunlight on the water. Add a wide shot and place the person small in the frame if you want the reflection to stand out.</li>
                         </ul>
-                        <p>A useful image brief names the subject, the action, the setting and where the viewer’s eye should go. In the labradoodle example, sharp fur and softer treats near the camera create depth. If the result looks too blurry, refine the instruction about focus and keep the rest of the brief the same.</p>
+                        <figure className="grid items-center gap-4 rounded-2xl border border-secondary/20 bg-white/70 p-4 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] sm:p-6">
+                            <Image className="w-full rounded-xl" src="/images/course-labradoodle-prompt.webp" alt="A sharp labradoodle against an orange background with flying dog treats and softer treats in the foreground" width={1024} height={1024} sizes="(min-width: 940px) 360px, (min-width: 640px) 40vw, calc(100vw - 72px)" />
+                            <figcaption>
+                                <strong className="text-secondary">Where should the viewer look?</strong>
+                                <p className="mt-2">In this course example, the prompt asks for a sharp dog and softer treats near the camera. The sharp fur draws your eye to the dog, and the softer treats make the scene feel deeper. Some treats also have motion blur. If you want them to look more frozen, change that part of the prompt and keep the rest the same.</p>
+                            </figcaption>
+                        </figure>
+                        <p>To try the course activity, give two image tools the same brief for a fictional restaurant logo. Compare spelling, whether it fits the brief and whether it stays readable at a small size. Repeat with another sample before deciding which tool fits the job.</p>
                         <p>Voice generation turns a script into speech. Voice cloning uses a recording to make the voice sound like a particular person. Use your own voice or get the speaker’s permission. If someone who sounds familiar asks for a payment, verify it through a number or channel you already trust. For generated music, check the rights before using it in an ad.</p>
                         <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
                             <a className="underline underline-offset-4" href="https://consumer.ftc.gov/consumer-alerts/2024/04/fighting-back-against-harmful-voice-cloning">FTC guidance on voice cloning</a>
                             <a className="underline underline-offset-4" href="https://help.suno.com/en/articles/2410177">Suno commercial-use guidance</a>
                         </p>
+                        <p>A watermark is a hidden mark some tools add to audio so it can be checked later. A detection tool looks for that mark or signs that the recording was generated. Use those results as clues. To verify an unusual payment request, still contact the person through a known channel.</p>
                         <h3 className="text-2xl font-bold text-secondary">Tools from the module</h3>
                         <dl className="divide-y divide-secondary/15 rounded-2xl border border-secondary/20 px-5">
                             {tools.map(({ type, names, example }) => (
@@ -158,6 +200,23 @@ export default function MultimodalAiForBusinessPage() {
                         <p className="text-sm"><a className="underline underline-offset-4" href="https://github.com/black-forest-labs/flux">FLUX model and licence examples</a></p>
                         <p>A <strong>world model</strong> responds as someone moves through a scene. Imagine practising how to read food labels in a virtual supermarket. Rather than following a fixed video, you choose an aisle and the view changes. Tools such as Genie are still experimental, so check how reliably the layout and details stay in place if you use one for a lesson.</p>
                         <p>These ideas also apply to education, product design and gaming. A teacher can illustrate a hard-to-picture idea, a designer can show an early concept before making a prototype, and a game team can explore characters and settings. In health education, generated images can illustrate example scenarios. Clinical decisions need validated tools and qualified oversight.</p>
+                        <p>One unusual course example used images to work with numbers. Researchers represented tabular data as an image, then used image processing to estimate missing values. That’s called <strong>imputation</strong>. Think of estimating a blank in a worksheet from the cells around it. The result is still an estimate and should be marked as such.</p>
+                    </section>
+
+                    <section aria-labelledby="models-heading" className="space-y-5 border-t border-secondary/20 pt-8">
+                        <h2 id="models-heading" className="scroll-mt-24 text-3xl font-extrabold leading-tight text-secondary sm:text-4xl">What the tools look like</h2>
+                        <p>A model is the system that makes the result. An app is where you use it. These screenshots show an image model, a website that runs image models and a model that makes an interactive scene.</p>
+                        {modelScreenshots.map(({ title: modelTitle, image, width, height, alt, description, source, sourceLabel }) => (
+                            <figure key={image} className="overflow-hidden rounded-2xl border border-secondary/20 bg-white/80">
+                                <Image className="mx-auto block h-auto max-w-full border-b border-secondary/15" src={image} alt={alt} width={width} height={height} sizes="(min-width: 940px) 896px, calc(100vw - 40px)" />
+                                <figcaption className="space-y-2 p-5 sm:p-6">
+                                    <h3 className="text-2xl font-bold text-secondary">{modelTitle}</h3>
+                                    <p>{description}</p>
+                                    <a href={source} className="inline-block text-sm font-semibold underline underline-offset-4">{sourceLabel}</a>
+                                </figcaption>
+                            </figure>
+                        ))}
+                        <p>People can use world models to explore game levels or prototype training environments. Researchers also study whether simulated worlds can help train robots. Test the scene before relying on it. An environment can look convincing even if its layout or behaviour changes unexpectedly.</p>
                     </section>
 
                     <section aria-labelledby="agent-heading" className="space-y-5 border-t border-secondary/20 pt-8">
