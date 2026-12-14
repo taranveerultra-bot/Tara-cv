@@ -26,10 +26,9 @@ function Workflow({ caption, steps }: { caption: string; steps: Step[] }) {
     return (
         <figure className="rounded-2xl border border-secondary/20 bg-primary/25 p-4 sm:p-6">
             <figcaption className="font-bold text-secondary">{caption}</figcaption>
-            <ol className="mt-4 grid grid-cols-[repeat(auto-fit,minmax(min(100%,10rem),1fr))] gap-3">
-                {steps.map(({ label, detail }, index) => (
+            <ol className="mt-4 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,10rem),1fr))] gap-3">
+                {steps.map(({ label, detail }) => (
                     <li key={label} className="rounded-xl border border-secondary/20 bg-white/85 p-4">
-                        <span aria-hidden="true" className="mr-2 font-mono text-sm text-secondary">{index === 0 ? "1." : `→ ${index + 1}.`}</span>
                         <strong className="text-secondary">{label}</strong>
                         <p className="mt-2 text-sm leading-relaxed">{detail}</p>
                     </li>
