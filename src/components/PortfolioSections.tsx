@@ -242,33 +242,31 @@ export const AboutSection = () => (
                         </div>
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
                             <div className="flex items-center gap-3 sm:gap-4">
-                                <Image
-                                    src="/images/iatd-generative-ai-microskill.webp"
-                                    alt="Institute of Applied Technology Digital Microskill badge"
-                                    width={512}
-                                    height={512}
-                                    sizes="(min-width: 640px) 104px, 72px"
-                                    className="h-auto w-[72px] shrink-0 sm:w-[104px]"
-                                />
+                                <Link
+                                    href="https://training.tafensw.edu.au/badges/badge.php?hash=f0d5961cb18f3cbe972d5f404c22d8557e350c7e"
+                                    aria-label="Verify the Generative AI and its Business Applications badge"
+                                    className="shrink-0 rounded-lg transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                                >
+                                    <Image
+                                        src="/images/iatd-generative-ai-microskill.webp"
+                                        alt="Institute of Applied Technology Digital Microskill badge"
+                                        width={512}
+                                        height={512}
+                                        sizes="(min-width: 640px) 104px, 72px"
+                                        className="h-auto w-[72px] sm:w-[104px]"
+                                    />
+                                </Link>
                                 <div className="min-w-0">
                                     <h4 className="text-xl font-bold leading-tight">Generative AI and its Business Applications</h4>
                                     <p className="mt-1 text-lg font-semibold">TAFE NSW, Australia</p>
                                 </div>
                             </div>
-                            <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
-                                <Link
-                                    href="https://training.tafensw.edu.au/badges/badge.php?hash=f0d5961cb18f3cbe972d5f404c22d8557e350c7e"
-                                    className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                                >
-                                    Verify badge
-                                </Link>
-                                <Link
-                                    href="/insights/generative-ai-for-business"
-                                    className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                                >
-                                    Read my insight on generative AI for business
-                                </Link>
-                            </div>
+                            <Link
+                                href="/insights/generative-ai-for-business"
+                                className="mt-3 inline-block text-sm font-semibold underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                            >
+                                Read my insight on generative AI for business
+                            </Link>
                         </div>
                     </section>
                     <div className="mt-6 max-w-md space-y-4">
