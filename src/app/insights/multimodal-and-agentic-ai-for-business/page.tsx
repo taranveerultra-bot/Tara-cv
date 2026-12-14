@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { HiArrowLeft } from "react-icons/hi2";
 
+import AiVideoSample, { featuredAiVideoId } from "@/components/AiVideoSample";
 import Container from "@/components/Container";
 import { multimodalAiInsight } from "@/data/insights";
 
@@ -233,6 +234,12 @@ export default function MultimodalAiForBusinessPage() {
                                 </div>
                             ))}
                         </div>
+                        <figure className="mx-auto max-w-xs">
+                            <div className="overflow-hidden rounded-2xl bg-black">
+                                <AiVideoSample videoId={featuredAiVideoId} title="100% AI-generated video from Taran’s portfolio" />
+                            </div>
+                            <figcaption className="mt-2 text-sm">A 100% AI-generated video from my portfolio.</figcaption>
+                        </figure>
                         <h3 className="text-2xl font-bold text-secondary">Try the same short brief in two tools</h3>
                         <p>Use the green mug from the examples above. Start with one product photo and ask for a slow push in, soft daylight and a steady mug. Keep the brief and frame shape the same in both tools. When you compare the clips, check whether the handle and colour stay the same, whether the camera move feels smooth, and how much editing you’d need before publishing.</p>
                         <p>If you’re testing a storyboard, a rough clip may be enough. If you’re publishing a product ad, review the result against the real product, including any label, shape or colour that changes between frames.</p>

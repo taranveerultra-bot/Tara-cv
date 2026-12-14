@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiFacebook, SiInstagram, SiMeta, SiX } from "react-icons/si";
 
+import AiVideoSample, { featuredAiVideoId } from "./AiVideoSample";
 import Container from "./Container";
 import Icon from "./Icon";
 import Section from "./Section";
@@ -91,30 +92,10 @@ export const AICreativeSection = () => (
 
                 <div className="grid gap-5 sm:grid-cols-2">
                     <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[2rem] border border-white/15 bg-black shadow-2xl">
-                        <div className="aspect-[9/16]">
-                            <iframe
-                                className="h-full w-full"
-                                src="https://www.youtube-nocookie.com/embed/S-qZfGwx3rQ"
-                                title="100% AI-generated video production work sample one"
-                                loading="lazy"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerPolicy="strict-origin-when-cross-origin"
-                                allowFullScreen
-                            />
-                        </div>
+                        <AiVideoSample videoId={featuredAiVideoId} title="100% AI-generated video production work sample one" />
                     </div>
                     <div className="mx-auto w-full max-w-sm overflow-hidden rounded-[2rem] border border-white/15 bg-black shadow-2xl">
-                        <div className="aspect-[9/16]">
-                            <iframe
-                                className="h-full w-full"
-                                src="https://www.youtube-nocookie.com/embed/938mezzkcqw"
-                                title="100% AI-generated video production work sample two"
-                                loading="lazy"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerPolicy="strict-origin-when-cross-origin"
-                                allowFullScreen
-                            />
-                        </div>
+                        <AiVideoSample videoId="938mezzkcqw" title="100% AI-generated video production work sample two" />
                     </div>
                     <div className="space-y-5 border-t border-white/20 pt-6 sm:col-span-2">
                         <div className="flex items-start gap-3">
