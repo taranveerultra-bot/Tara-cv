@@ -4,7 +4,7 @@ import Link from "next/link";
 import { HiArrowLeft } from "react-icons/hi2";
 
 import Container from "@/components/Container";
-import { generativeAiInsight, multimodalAiInsight } from "@/data/insights";
+import { multimodalAiInsight } from "@/data/insights";
 
 const { slug, title, summary, eyebrow } = multimodalAiInsight;
 
@@ -350,10 +350,6 @@ export default function MultimodalAiForBusinessPage() {
                         <p>Both examples keep a weekly routine. The enquiry agent starts when a customer writes in. Pick a workflow you perform often enough to measure, then use a few test cases in Zapier, Make or Copilot Studio before giving it access to live work.</p>
                     </section>
 
-                    <footer className="space-y-3 border-t border-secondary/20 pt-6 text-sm">
-                        <p>Based on my notes from the multimodal and agentic AI module of TAFE NSW’s Generative AI and its Business Applications course. The scenarios and timings are illustrative.</p>
-                        <Link href={`/insights/${generativeAiInsight.slug}`} className="font-semibold underline underline-offset-4">Read the first article on generative AI for business</Link>
-                    </footer>
                 </div>
             </Container>
         </article>
