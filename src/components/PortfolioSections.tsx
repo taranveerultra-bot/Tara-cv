@@ -259,6 +259,17 @@ export const AboutSection = () => (
                         <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
                             <h4 className="text-xl font-bold leading-tight">CAD Design</h4>
                         </div>
+                        <div className="rounded-[2rem] border border-black/20 bg-white/70 p-5">
+                            <h4 className="text-xl font-bold leading-tight">Generative AI and its Business Applications</h4>
+                            <p className="mt-1 text-sm font-semibold">TAFE NSW, Australia</p>
+                            <p className="mt-2 text-sm">Microskill course · In progress</p>
+                            <Link
+                                href="https://store.training.tafensw.edu.au/product/generative-ai-and-its-business-applications/"
+                                className="mt-3 inline-block text-sm font-semibold underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                            >
+                                View official course
+                            </Link>
+                        </div>
                     </section>
                     <div className="mt-6 max-w-md space-y-4">
                         {certifications.map((certification) => (
