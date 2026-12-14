@@ -255,12 +255,20 @@ export const AboutSection = () => (
                                     <p className="mt-1 text-lg font-semibold">TAFE NSW, Australia</p>
                                 </div>
                             </div>
-                            <Link
-                                href="/insights/generative-ai-for-business"
-                                className="mt-3 inline-block text-sm font-semibold underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                            >
-                                Read my insight on generative AI for business
-                            </Link>
+                            <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
+                                <Link
+                                    href="https://training.tafensw.edu.au/badges/badge.php?hash=f0d5961cb18f3cbe972d5f404c22d8557e350c7e"
+                                    className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                                >
+                                    Verify badge
+                                </Link>
+                                <Link
+                                    href="/insights/generative-ai-for-business"
+                                    className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                                >
+                                    Read my insight on generative AI for business
+                                </Link>
+                            </div>
                         </div>
                     </section>
                     <div className="mt-6 max-w-md space-y-4">
