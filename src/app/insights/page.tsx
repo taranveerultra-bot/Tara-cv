@@ -23,6 +23,18 @@ export default function InsightsPage() {
 
             <section className="py-20 sm:py-28">
                 <Container>
+                    <article id="generative-ai-and-automation-for-business" className="mb-10 max-w-3xl scroll-mt-28">
+                        <p className="mb-2 text-sm font-semibold text-foreground-accent">Upcoming post</p>
+                        <h2 className="text-2xl font-extrabold leading-tight sm:text-4xl">
+                            Generative AI and Automation for Business
+                        </h2>
+                        <div className="mt-4 space-y-3 leading-relaxed text-foreground-accent">
+                            <p>How businesses can use AI to automate everyday work, from following up on enquiries to preparing weekly reports.</p>
+                            <p>The power of AI in data analysis. Use tools like Power BI and Google Sheets to spot trends, check results and make better decisions.</p>
+                            <p>How bots can answer common questions, collect details and hand off to a person when needed.</p>
+                        </div>
+                    </article>
+
                     <div className="border-t border-black/20">
                         {insights.map((insight) => (
                             <article key={insight.slug} className="border-b border-black/20">
