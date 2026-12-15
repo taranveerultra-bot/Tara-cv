@@ -26,7 +26,15 @@ export const responsibleAiInsight: Insight = {
     summary: "How businesses can use generative AI creatively while protecting private data, respecting copyright, and checking for bias, errors and misleading content.",
 };
 
+export const websiteDesignInsight: Insight = {
+    slug: "how-i-design-a-website-for-a-business",
+    eyebrow: "Website design",
+    title: "How I Design a Website for a Business",
+    summary: "How I design for different markets, take care of the technical side and keep improving after launch.",
+};
+
 export const insights: Insight[] = [
+    websiteDesignInsight,
     responsibleAiInsight,
     multimodalAiInsight,
     generativeAiInsight,

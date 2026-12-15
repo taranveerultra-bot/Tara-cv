@@ -1,0 +1,76 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+
+import Container from "@/components/Container";
+import { websiteDesignInsight } from "@/data/insights";
+
+const { slug, title, summary } = websiteDesignInsight;
+
+export const metadata: Metadata = {
+    title,
+    description: summary,
+    alternates: { canonical: `/insights/${slug}` },
+};
+
+const headingClass = "text-2xl font-extrabold leading-tight text-secondary sm:text-3xl";
+const linkClass = "font-semibold text-secondary underline underline-offset-4";
+
+export default function WebsiteDesignInsightPage() {
+    return (
+        <article>
+            <header className="bg-primary pb-12 pt-28 sm:pb-16 sm:pt-36">
+                <Container>
+                    <h1 className="max-w-5xl text-balance text-4xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">{title}</h1>
+                    <p className="mt-4 font-semibold">By Taran</p>
+                </Container>
+            </header>
+
+            <Container>
+                <div className="mx-auto max-w-4xl space-y-12 py-12 text-lg leading-relaxed text-foreground-accent sm:py-20">
+                    <section className="space-y-4">
+                        <h2 className={headingClass}>What I think about before I design</h2>
+                        <p>When I start designing a website, I ask three things. Who is coming to this site? What should they feel when they land? What do they need to do next?</p>
+                        <p>That’s where visual hierarchy comes in. It’s the order in which your eye sees things. For <a className={linkClass} href="https://harmonyclean.co.nz/" target="_blank" rel="noopener noreferrer">Harmony Clean</a>, the first thing I want a commercial customer to feel is trust. Start with a clear message about what the team does, show the people behind the business in a short team video, and make the enquiry button easy to find.</p>
+                        <p>The earlier Harmony Clean site looked more traditional. It was a young business, and I wanted it to feel familiar and established. It brought in enquiries. When the focus shifted to commercial customers, I changed the site to show more of the team and give those customers a reason to trust us.</p>
+                    </section>
+
+                    <section className="space-y-4">
+                        <h2 className={headingClass}>Different markets need different designs</h2>
+                        <p>In a lower-priced market, a site that looks too expensive can make people think the quote will be too high. For a luxury audience, I like a calmer design with fewer images, subtle colours and a few carefully chosen words.</p>
+                        <p>I like the way <a className={linkClass} href="https://archipro.co.nz/" target="_blank" rel="noopener noreferrer">ArchiPro</a> shows architecture. The colours are subtle, the layout is minimal and your eye moves naturally from left to right. I see design as a kind of art. I look at how the first image makes people feel and what might make them stop scrolling. I also use AI to explore visual ideas and see what fits the audience.</p>
+                        <p>I take a similar approach with <a className={linkClass} href="https://www.matchmakingbureau.com/" target="_blank" rel="noopener noreferrer">The Matchmaking Bureau</a>. I use fewer images and faces. The design is subtle, and the feeling matters.</p>
+                        <p>With <a className={linkClass} href="https://taxpop.co.nz/" target="_blank" rel="noopener noreferrer">TaxPop</a>, people come with a tax issue they want to sort out. The design is minimal so they can get to the right information or tool quickly.</p>
+                        <p>I’m building <a className={linkClass} href="https://aotearoaclub.com/" target="_blank" rel="noopener noreferrer">Aotearoa Club</a> now. My goal is to make it one of New Zealand’s biggest platforms for art, culture, dance and mindful activities like yoga.</p>
+                    </section>
+
+                    <section className="space-y-4">
+                        <h2 className={headingClass}>The technical side of a website</h2>
+                        <ul className="list-disc space-y-2 pl-6">
+                            <li>Website speed, from the landing page to the pages people visit next</li>
+                            <li>Website architecture, including folder structure, page structure and slugs</li>
+                            <li>Technical SEO, including schema data, canonical tags and <code>robots.txt</code></li>
+                            <li>Internal and external links, including follow and nofollow links and where backlinks come from</li>
+                            <li>Analytics and Google tools</li>
+                        </ul>
+                    </section>
+
+                    <section className="space-y-4">
+                        <h2 className={headingClass}>Keep improving after launch</h2>
+                        <p>The first version is the base. I look at a website after launch the way a painter looks at a painting. Does this belong here? Would that work better somewhere else? With a website, I can move things around and use enquiry data to see whether the change helped. That’s how I keep improving it.</p>
+                        <figure className="pt-3">
+                            <Image
+                                src="/images/website-design-painter-and-sculptor.webp"
+                                alt="A painter working on a canvas on the left and a sculptor shaping a piece of stone on the right"
+                                width={1536}
+                                height={1024}
+                                sizes="(min-width: 1024px) 896px, calc(100vw - 48px)"
+                                className="h-auto w-full rounded-2xl"
+                            />
+                            <figcaption className="mt-3 text-sm leading-relaxed">I put the painter on the left and the sculptor on the right so your eye moves from adding a detail to taking one away. Both are ways to improve the work. Even where you put an image has a reason.</figcaption>
+                        </figure>
+                    </section>
+                </div>
+            </Container>
+        </article>
+    );
+}
