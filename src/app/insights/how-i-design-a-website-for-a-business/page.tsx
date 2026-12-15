@@ -26,7 +26,7 @@ export default function WebsiteDesignInsightPage() {
             </header>
 
             <Container>
-                <div className="mx-auto max-w-4xl space-y-12 py-12 text-lg leading-relaxed text-foreground-accent sm:py-20">
+                <div className="mx-auto max-w-4xl space-y-12 pt-12 text-lg leading-relaxed text-foreground-accent sm:pt-20">
                     <section className="space-y-4">
                         <h2 className={headingClass}>What I think about before I design</h2>
                         <p>When I start designing a website, I ask three things. Who is coming to this site? What should they feel when they land? What do they need to do next?</p>
@@ -54,22 +54,31 @@ export default function WebsiteDesignInsightPage() {
                         </ul>
                     </section>
 
-                    <section className="space-y-4">
-                        <h2 className={headingClass}>Keep improving after launch</h2>
-                        <p>The first version is the base. I look at a website after launch the way a painter looks at a painting. Does this belong here? Would that work better somewhere else? With a website, I can move things around and use enquiry data to see whether the change helped. That’s how I keep improving it.</p>
-                        <figure className="pt-3">
-                            <Image
-                                src="/images/website-design-painter-and-sculptor.webp"
-                                alt="A painter working on a canvas on the left and a sculptor shaping a piece of stone on the right"
-                                width={1536}
-                                height={1024}
-                                sizes="(min-width: 1024px) 896px, calc(100vw - 48px)"
-                                className="h-auto w-full rounded-2xl"
-                            />
-                            <figcaption className="mt-3 text-sm leading-relaxed">I put the painter on the left and the sculptor on the right so your eye moves from adding a detail to taking one away. Both are ways to improve the work. Even where you put an image has a reason.</figcaption>
-                        </figure>
-                    </section>
                 </div>
+
+                <section aria-labelledby="improving-after-launch" className="mx-auto my-12 grid max-w-6xl items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.65fr)_minmax(0,1fr)] lg:gap-10 sm:mb-20">
+                    <Image
+                        src="/images/website-design-painter.webp"
+                        alt="A painter working on a canvas at an easel"
+                        width={720}
+                        height={960}
+                        sizes="(min-width: 1024px) 300px, 256px"
+                        className="mx-auto h-auto w-full max-w-64 rounded-2xl lg:max-w-none"
+                    />
+                    <div className="mx-auto max-w-2xl space-y-4 text-lg leading-relaxed text-foreground-accent">
+                        <h2 id="improving-after-launch" className={headingClass}>Keep improving after launch</h2>
+                        <p>The first version is the base. I look at a website after launch the way a painter looks at a painting. Does this belong here? Would that work better somewhere else? With a website, I can move things around and use enquiry data to see whether the change helped. That’s how I keep improving it.</p>
+                        <p>I chose the painter for the left and the sculpture for the right to show two ways to improve the work. A painter can add a detail. A sculptor can take one away. On a website, even where you put an image has a reason.</p>
+                    </div>
+                    <Image
+                        src="/images/website-design-sculpture.webp"
+                        alt="A classical marble bust on display"
+                        width={720}
+                        height={960}
+                        sizes="(min-width: 1024px) 300px, 256px"
+                        className="mx-auto h-auto w-full max-w-64 rounded-2xl lg:max-w-none"
+                    />
+                </section>
             </Container>
         </article>
     );
