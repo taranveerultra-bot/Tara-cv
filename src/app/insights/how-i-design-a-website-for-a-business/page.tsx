@@ -38,8 +38,8 @@ export default function WebsiteDesignInsightPage() {
                         <h2 className={headingClass}>Different markets need different designs</h2>
                         <p>In a lower-priced market, a site that looks too expensive can make people think the quote will be too high. For a luxury audience, I like a calmer design with fewer images, subtle colours and a few carefully chosen words.</p>
                         <div className="space-y-2">
-                            <h3 className="text-xl font-bold text-secondary">ArchiPro design example</h3>
-                            <p>I like the way <a className={linkClass} href="https://archipro.co.nz/" target="_blank" rel="noopener noreferrer">ArchiPro</a> shows architecture. The colours are subtle, the layout is minimal and your eye moves naturally from left to right. I see design as a kind of art. I look at how the first image makes people feel and what might make them stop scrolling. I also use AI to explore visual ideas and see what fits the audience.</p>
+                            <h3 className="text-xl font-bold text-secondary">External design example · ArchiPro</h3>
+                            <p>I like the way <a className={linkClass} href="https://archipro.co.nz/" target="_blank" rel="noopener noreferrer">ArchiPro</a> shows architecture. The colours are subtle, the layout is minimal and your eye moves naturally from left to right. I see design as a kind of art. I look at how the first image makes people feel and what might make them stop scrolling.</p>
                         </div>
                         <p>I take a similar approach with <a className={linkClass} href="https://www.matchmakingbureau.com/" target="_blank" rel="noopener noreferrer">The Matchmaking Bureau</a>. I use fewer images and faces. The design is subtle, and the feeling matters.</p>
                         <p>With <a className={linkClass} href="https://taxpop.co.nz/" target="_blank" rel="noopener noreferrer">TaxPop</a>, people come with a tax issue they want to sort out. The design is minimal so they can get to the right information or tool quickly.</p>
