@@ -38,7 +38,7 @@ export default function WebsiteDesignInsightPage() {
                         <p>In a lower-priced market, a site that looks too expensive can make people think the quote will be too high. For a luxury audience, I like a calmer design with fewer images, subtle colours and a few carefully chosen words.</p>
                         <div className="space-y-2">
                             <h3 className="text-xl font-bold text-secondary">External design example</h3>
-                            <p>I like the way one architecture website shows its projects. The colours are subtle, the layout is minimal and your eye moves naturally from left to right. I see design as a kind of art. I look at how the first image makes people feel and what might make them stop scrolling.</p>
+                            <p className="text-xl leading-relaxed sm:text-2xl">I appreciate simple, well-considered design. Subtle colours, clean layouts, and strong visual hierarchy can have a powerful impact. I’m interested in how design shapes first impressions and influences the way people interact with content.</p>
                         </div>
                         <p>I take a similar approach with <strong>The Matchmaking Bureau</strong>. I use fewer images and faces. The design is subtle, and the feeling matters.</p>
                         <p>With <strong>TaxPop</strong>, people come with a tax issue they want to sort out. The design is minimal so they can get to the right information or tool quickly.</p>
