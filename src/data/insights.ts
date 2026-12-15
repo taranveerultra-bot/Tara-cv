@@ -29,7 +29,7 @@ export const responsibleAiInsight: Insight = {
 export const websiteDesignInsight: Insight = {
     slug: "how-i-design-a-website-for-a-business",
     eyebrow: "Website design",
-    title: "How I Design a Website for a Business",
+    title: "My Approach to Web Design",
     summary: "How I design for different markets, take care of the technical side and keep improving after launch.",
 };
 
