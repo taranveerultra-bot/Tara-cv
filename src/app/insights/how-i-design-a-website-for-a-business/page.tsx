@@ -13,7 +13,6 @@ export const metadata: Metadata = {
 };
 
 const headingClass = "text-2xl font-extrabold leading-tight text-secondary sm:text-3xl";
-const linkClass = "font-semibold text-secondary underline underline-offset-4";
 
 export default function WebsiteDesignInsightPage() {
     return (
@@ -30,8 +29,8 @@ export default function WebsiteDesignInsightPage() {
                     <section className="space-y-4">
                         <h2 className={headingClass}>What I think about before I design</h2>
                         <p>When I start designing a website, I ask three things. Who is coming to this site? What should they feel when they land? What do they need to do next?</p>
-                        <p>That’s where visual hierarchy comes in. It’s the order in which your eye sees things. For <a className={linkClass} href="https://harmonyclean.co.nz/" target="_blank" rel="noopener noreferrer">Harmony Clean</a>, the first thing I want a commercial customer to feel is trust. Start with a clear message about what the team does, show the people behind the business in a short team video, and make the enquiry button easy to find.</p>
-                        <p>The earlier Harmony Clean site looked more traditional. It was a young business, and I wanted it to feel familiar and established. It brought in enquiries. When the focus shifted to commercial customers, I changed the site to show more of the team and give those customers a reason to trust us.</p>
+                        <p>That’s where visual hierarchy comes in. It’s the order in which your eye sees things. For <strong>Harmony Clean</strong>, the first thing I want a commercial customer to feel is trust. Start with a clear message about what the team does, show the people behind the business in a short team video, and make the enquiry button easy to find.</p>
+                        <p>The earlier <strong>Harmony Clean</strong> site looked more traditional. It was a young business, and I wanted it to feel familiar and established. It brought in enquiries. When the focus shifted to commercial customers, I changed the site to show more of the team and give those customers a reason to trust us.</p>
                     </section>
 
                     <section className="space-y-4">
@@ -41,9 +40,9 @@ export default function WebsiteDesignInsightPage() {
                             <h3 className="text-xl font-bold text-secondary">External design example</h3>
                             <p>I like the way one architecture website shows its projects. The colours are subtle, the layout is minimal and your eye moves naturally from left to right. I see design as a kind of art. I look at how the first image makes people feel and what might make them stop scrolling.</p>
                         </div>
-                        <p>I take a similar approach with <a className={linkClass} href="https://www.matchmakingbureau.com/" target="_blank" rel="noopener noreferrer">The Matchmaking Bureau</a>. I use fewer images and faces. The design is subtle, and the feeling matters.</p>
-                        <p>With <a className={linkClass} href="https://taxpop.co.nz/" target="_blank" rel="noopener noreferrer">TaxPop</a>, people come with a tax issue they want to sort out. The design is minimal so they can get to the right information or tool quickly.</p>
-                        <p>I’m building <a className={linkClass} href="https://aotearoaclub.com/" target="_blank" rel="noopener noreferrer">Aotearoa Club</a> now. My goal is to make it one of New Zealand’s biggest platforms for art, culture, dance and mindful activities like yoga.</p>
+                        <p>I take a similar approach with <strong>The Matchmaking Bureau</strong>. I use fewer images and faces. The design is subtle, and the feeling matters.</p>
+                        <p>With <strong>TaxPop</strong>, people come with a tax issue they want to sort out. The design is minimal so they can get to the right information or tool quickly.</p>
+                        <p>I’m building <strong>Aotearoa Club</strong> now. My goal is to make it one of New Zealand’s biggest platforms for art, culture, dance and mindful activities like yoga.</p>
                     </section>
 
                     <section className="space-y-4">
