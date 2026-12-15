@@ -283,12 +283,6 @@ export const AboutSection = () => (
                                     <p className="mt-1 text-lg font-semibold">TAFE NSW, Australia</p>
                                 </div>
                             </div>
-                            <Link
-                                href="/insights/generative-ai-for-business"
-                                className="mt-3 inline-block text-sm font-semibold underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                            >
-                                Read my insight on generative AI for business
-                            </Link>
                         </div>
                     </section>
                     <div className="mt-6 max-w-md space-y-4">
