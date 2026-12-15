@@ -71,12 +71,12 @@ export default function WebsiteDesignInsightPage() {
                         <p>I chose the painter for the left and the sculptor for the right to show two ways to improve the work. A painter can add a detail. A sculptor can take one away. On a website, even where you put an image has a reason.</p>
                     </div>
                     <Image
-                        src="/images/website-design-sculptor.webp"
-                        alt="A sculptor shaping a large clay bust by hand in a studio"
-                        width={720}
-                        height={960}
-                        sizes="(min-width: 1024px) 300px, 256px"
-                        className="mx-auto h-auto w-full max-w-64 rounded-2xl lg:max-w-none"
+                        src="/images/website-design-stone-carver.webp"
+                        alt="A stone carver concentrating as he works a block of stone by hand"
+                        width={420}
+                        height={755}
+                        sizes="(min-width: 1024px) 225px, 256px"
+                        className="mx-auto h-auto w-full max-w-64 rounded-2xl lg:ml-auto lg:mr-0 lg:w-3/4"
                     />
                 </section>
             </Container>
