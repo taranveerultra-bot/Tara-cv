@@ -56,6 +56,20 @@ export default function WebsiteDesignInsightPage() {
                         </ul>
                     </section>
 
+                    <section className="space-y-4">
+                        <h2 className={headingClass}>Website technology</h2>
+                        <p>I start with what people need to do on the site and what the team needs to manage. That tells me which tools the site needs.</p>
+                        <ul className="list-disc space-y-2 pl-6">
+                            <li><strong>Content and filters.</strong> A CMS such as Sanity, a clear blog structure and filters that help people narrow down what they see.</li>
+                            <li><strong>Bookings and forms.</strong> Booking systems for customers or businesses, calendars, form submissions and file storage.</li>
+                            <li><strong>Accounts and payments.</strong> Clerk or Supabase for sign-in, memberships and subscriptions, and Stripe or Airwallex for payments.</li>
+                            <li><strong>Data.</strong> Neon or Supabase for website data, and Firebolt for analytics workloads.</li>
+                            <li><strong>Hosting and development.</strong> Vercel or Netlify for cloud hosting, Cloudflare for handling traffic, and GitHub and Codex for development.</li>
+                            <li><strong>Email and automation.</strong> Email systems, push notifications, n8n workflows and lead discovery with Hunter.io, Apollo or Google Maps APIs.</li>
+                            <li><strong>AI and internal tools.</strong> Chatbots, knowledge bases and LangChain, plus internal boards, website SOPs and <code>AGENTS.md</code> for project instructions.</li>
+                        </ul>
+                    </section>
+
                 </div>
 
                 <section aria-labelledby="improving-after-launch" className="mx-auto my-12 grid max-w-6xl items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.65fr)_minmax(0,1fr)] lg:gap-10 sm:mb-20">
