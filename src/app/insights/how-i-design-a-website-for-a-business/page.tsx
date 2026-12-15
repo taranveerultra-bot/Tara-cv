@@ -68,11 +68,11 @@ export default function WebsiteDesignInsightPage() {
                     <div className="mx-auto max-w-2xl space-y-4 text-lg leading-relaxed text-foreground-accent">
                         <h2 id="improving-after-launch" className={headingClass}>Keep improving after launch</h2>
                         <p>The first version is the base. I look at a website after launch the way a painter looks at a painting. Does this belong here? Would that work better somewhere else? With a website, I can move things around and use enquiry data to see whether the change helped. That’s how I keep improving it.</p>
-                        <p>I chose the painter for the left and the sculpture for the right to show two ways to improve the work. A painter can add a detail. A sculptor can take one away. On a website, even where you put an image has a reason.</p>
+                        <p>I chose the painter for the left and the sculptor for the right to show two ways to improve the work. A painter can add a detail. A sculptor can take one away. On a website, even where you put an image has a reason.</p>
                     </div>
                     <Image
-                        src="/images/website-design-sculpture.webp"
-                        alt="A classical marble bust on display"
+                        src="/images/website-design-sculptor.webp"
+                        alt="A sculptor shaping a large clay bust by hand in a studio"
                         width={720}
                         height={960}
                         sizes="(min-width: 1024px) 300px, 256px"
