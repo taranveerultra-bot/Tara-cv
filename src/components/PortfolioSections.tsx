@@ -66,6 +66,18 @@ export const ProjectsSection = () => (
                 compactTitle
             >
                 <ProjectsCarousel />
+                <article id="local-business-growth" aria-labelledby="local-business-growth-heading" className="mt-12 max-w-4xl border-t border-black/15 pt-8 text-left sm:mt-16 sm:pt-10">
+                    <h3 id="local-business-growth-heading" className="text-2xl font-bold tracking-tight sm:text-3xl">
+                        From a Local Service Business to an Established Brand
+                    </h3>
+                    <div className="mt-5 max-w-3xl space-y-4 text-lg leading-relaxed text-foreground-accent">
+                        <p>Over three years, I helped transform a local service company into an established brand with a strong online presence across multiple New Zealand markets.</p>
+                        <p>Starting from the ground up, I developed a long-term growth strategy combining SEO, Google Ads, content marketing, local search visibility and community partnerships. Rather than relying entirely on paid advertising, I focused on building sustainable organic visibility, generating consistent customer enquiries and strengthening the company&apos;s reputation.</p>
+                        <p>As the business grew, I introduced automation, internal systems and standard operating procedures to improve operational efficiency and support expansion into new markets.</p>
+                        <p>The achievement was not simply building a website or running advertising campaigns. It was creating a connected business ecosystem that supported customer acquisition, revenue growth, operational efficiency and long-term brand recognition.</p>
+                        <p className="font-semibold text-foreground">Measurable results can be provided upon request.</p>
+                    </div>
+                </article>
             </Section>
         </Container>
     </div>
