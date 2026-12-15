@@ -35,7 +35,7 @@ export default function WebsiteDesignInsightPage() {
                     </section>
 
                     <section className="space-y-4">
-                        <h2 className={headingClass}>Different markets need different designs</h2>
+                        <h2 className={headingClass}>The psychology of website design</h2>
                         <p>In a lower-priced market, a site that looks too expensive can make people think the quote will be too high. For a luxury audience, I like a calmer design with fewer images, subtle colours and a few carefully chosen words.</p>
                         <div className="space-y-2">
                             <h3 className="text-xl font-bold text-secondary">External design example · ArchiPro</h3>
