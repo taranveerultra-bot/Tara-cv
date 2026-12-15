@@ -24,7 +24,7 @@ export default function InsightsPage() {
             <section className="py-20 sm:py-28">
                 <Container>
                     <article className="mb-10 max-w-3xl">
-                        <p className="mb-2 text-sm font-semibold text-foreground-accent">{dataAnalysisPreview.eyebrow}</p>
+                        <p className="mb-2 text-sm font-bold text-foreground-accent">{dataAnalysisPreview.eyebrow}</p>
                         <h2 className="text-2xl font-extrabold leading-tight sm:text-4xl">
                             <Link href={`/insights/${dataAnalysisPreview.slug}`} className="underline-offset-4 hover:underline focus-visible:underline">
                                 {dataAnalysisPreview.title}

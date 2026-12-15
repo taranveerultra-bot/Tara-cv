@@ -37,7 +37,7 @@ export const dataAnalysisPreview: Insight = {
     slug: "data-analysis-for-business",
     eyebrow: "Upcoming post · Before New Year 2027",
     title: "Data Analysis for Business with Power BI, Google Sheets and AI Bots",
-    summary: "I’ll look at new ways to analyse business data using familiar tools like Power BI and Google Sheets. I’ll also show how AI bots can help spot patterns, explain changes in simple words and suggest what to check next.",
+    summary: "I will be talking about new ways to analyse business data using familiar tools like Power BI and Google Sheets. I’ll also show how AI bots can help spot patterns, explain changes in simple words and suggest what to check next.",
 };
 
 export const insights: Insight[] = [

@@ -16,7 +16,7 @@ export default function DataAnalysisPreviewPage() {
         <article>
             <header className="bg-primary pb-12 pt-28 sm:pb-16 sm:pt-36">
                 <Container>
-                    <p className="mb-3 font-semibold">{eyebrow}</p>
+                    <p className="mb-3 font-bold">{eyebrow}</p>
                     <h1 className="max-w-5xl text-balance text-4xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">{title}</h1>
                     <p className="mt-4 font-semibold">By Taran</p>
                 </Container>
