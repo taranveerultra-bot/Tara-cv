@@ -26,6 +26,20 @@ export const projects: IProject[] = [
             "Aotearoa Club activity discovery homepage featuring culture, dance and mindful movement experiences",
     },
     {
+        title: "Santauro Services",
+        category: "Website in development",
+        summary:
+            "A website project for a New Zealand business that makes custom branded mesh banners for construction sites, events and commercial spaces.",
+        outcome: "A website that helps customers compare mesh banner options and request a quote.",
+        responsibilities: ["Website development"],
+        results: ["In development"],
+        tags: ["Web development"],
+        accent: "",
+        image: "/images/projects/santauro-services.jpg",
+        imageAlt: "Branded mesh banner installed on construction fencing",
+        links: [{ label: "Visit website", href: "https://www.santauroservices.co.nz/" }],
+    },
+    {
         title: "Harmony Clean",
         category: "Long-term digital marketing & SEO growth",
         summary:
