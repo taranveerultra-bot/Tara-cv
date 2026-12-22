@@ -37,7 +37,18 @@ export const projects: IProject[] = [
         accent: "",
         image: "/images/projects/santauro-services.jpg",
         imageAlt: "Branded mesh banner installed on construction fencing",
-        links: [{ label: "Visit website", href: "https://www.santauroservices.co.nz/" }],
+        additionalEvidence: [
+            {
+                image: "/images/projects/santauro-services-before.png",
+                imageAlt: "Full-page screenshot of the previous Santauro Services Squarespace website",
+                title: "Before the rebuild: Squarespace",
+                description: "This is what the Santauro Services website looked like before the rebuild. The previous site was built with Squarespace. The rebuild is still in development.",
+            },
+        ],
+        links: [
+            { label: "Visit website", href: "https://www.santauroservices.co.nz/" },
+            { label: "View full before screenshot", href: "/images/projects/santauro-services-before.png" },
+        ],
     },
     {
         title: "Harmony Clean",
