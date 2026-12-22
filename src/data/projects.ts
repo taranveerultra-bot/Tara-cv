@@ -29,7 +29,7 @@ export const projects: IProject[] = [
         title: "Santauro Services",
         category: "Website in development",
         summary:
-            "A website project for a New Zealand business that makes custom branded mesh banners for construction sites, events and commercial spaces.",
+            "This website is still in development. It’s for a New Zealand business that makes custom branded mesh banners for construction sites, events and commercial spaces.",
         outcome: "A website that helps customers compare mesh banner options and request a quote.",
         responsibilities: ["Website development"],
         results: ["In development"],
