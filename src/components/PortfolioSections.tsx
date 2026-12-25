@@ -384,23 +384,6 @@ export const AboutSection = () => (
                         <span>Independent & hands-on</span>
                         <span>Always learning</span>
                     </div>
-
-                    <section id="video-introduction" aria-labelledby="video-introduction-heading" className="mt-12 rounded-[2rem] border border-black/20 bg-white/70 p-5 sm:p-7">
-                        <h3 id="video-introduction-heading" className="text-2xl font-bold text-secondary">
-                            Video introduction
-                        </h3>
-                        <video
-                            aria-labelledby="video-introduction-heading"
-                            className="mx-auto mt-5 aspect-[478/850] w-full max-w-[17rem] rounded-2xl bg-black object-contain"
-                            controls
-                            playsInline
-                            poster="/videos/taran-introduction.jpg"
-                            preload="none"
-                        >
-                            <source src="/videos/taran-introduction.mp4" type="video/mp4" />
-                            <a href="/videos/taran-introduction.mp4">Open the video introduction</a>
-                        </video>
-                    </section>
                 </div>
             </div>
             <div className="mt-12 flex flex-col gap-5 border-t border-black/25 pt-8 sm:flex-row sm:items-center sm:justify-between">
