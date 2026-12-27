@@ -1,3 +1,4 @@
+import PortraitIntroduction from "./PortraitIntroduction";
 import Image from "next/image";
 import Link from "next/link";
 import { HiChevronDown } from "react-icons/hi2";
@@ -385,14 +386,7 @@ export const AboutSection = () => (
                         <span>Always learning</span>
                     </div>
 
-                    <Image
-                        src="/taran-seated-portrait.png"
-                        alt="Taran seated in a director's chair"
-                        width={941}
-                        height={1672}
-                        sizes="(max-width: 480px) 90vw, 384px"
-                        className="mx-auto mt-10 h-auto w-full max-w-sm rounded-2xl"
-                    />
+                    <PortraitIntroduction />
                 </div>
             </div>
             <div className="mt-12 flex flex-col gap-5 border-t border-black/25 pt-8 sm:flex-row sm:items-center sm:justify-between">
