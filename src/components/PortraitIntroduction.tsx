@@ -33,10 +33,10 @@ export default function PortraitIntroduction() {
                 className="block w-full rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
             >
                 <Image
-                    src="/taran-seated-portrait.png"
-                    alt="Taran seated in a director's chair"
-                    width={941}
-                    height={1672}
+                    src="/taran-throne-portrait.jpeg"
+                    alt="Fantasy portrait of Taran on a throne beside a wolf"
+                    width={864}
+                    height={1152}
                     sizes="(max-width: 480px) 90vw, 384px"
                     className="h-auto w-full rounded-2xl"
                 />
