@@ -4,9 +4,18 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 
 export default function PortraitIntroduction() {
+    const howl = useRef<HTMLAudioElement>(null);
     const audio = useRef<HTMLAudioElement>(null);
     const [playing, setPlaying] = useState(false);
     const [error, setError] = useState(false);
+
+    function playHowl() {
+        const player = howl.current;
+        if (!player) return;
+
+        player.currentTime = 0;
+        void player.play().catch(() => setError(true));
+    }
 
     async function togglePlayback() {
         const player = audio.current;
@@ -26,24 +35,34 @@ export default function PortraitIntroduction() {
     }
 
     return (
-        <div className="mx-auto mt-10 w-full max-w-sm">
-            <button
-                type="button"
-                onClick={togglePlayback}
-                className="block w-full rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
-            >
-                <Image
-                    src="/taran-throne-portrait.jpeg"
-                    alt="Fantasy portrait of Taran on a throne beside a wolf"
-                    width={864}
-                    height={1152}
-                    sizes="(max-width: 480px) 90vw, 384px"
-                    className="h-auto w-full rounded-2xl"
+        <div className="relative mx-auto mt-10 w-full max-w-sm">
+            <div className="relative">
+                <button
+                    type="button"
+                    onClick={togglePlayback}
+                    className="block w-full rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+                >
+                    <Image
+                        src="/taran-throne-portrait.jpeg"
+                        alt="Fantasy portrait of Taran on a throne beside a wolf"
+                        width={864}
+                        height={1152}
+                        sizes="(max-width: 480px) 90vw, 384px"
+                        className="h-auto w-full rounded-2xl"
+                    />
+                    <span className="mt-3 inline-block font-semibold text-secondary underline underline-offset-4">
+                        {playing ? "Pause audio introduction" : "Play audio introduction"}
+                    </span>
+                </button>
+                <button
+                    type="button"
+                    aria-label="Make the wolf howl"
+                    title="Make the wolf howl"
+                    onClick={playHowl}
+                    className="absolute left-[74%] top-[39%] h-[32%] w-[25%] rounded-xl hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
                 />
-                <span className="mt-3 inline-block font-semibold text-secondary underline underline-offset-4">
-                    {playing ? "Pause audio introduction" : "Play audio introduction"}
-                </span>
-            </button>
+            </div>
+            <audio ref={howl} src="/wolf-howl.wav" preload="none" />
             <audio
                 ref={audio}
                 src="/taran-audio-introduction.mp3"
