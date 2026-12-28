@@ -35,7 +35,7 @@ export default function PortraitIntroduction() {
     }
 
     return (
-        <div className="relative mx-auto mt-10 w-full max-w-sm">
+        <div className="relative mx-auto mt-10 w-full max-w-2xl">
             <div className="relative">
                 <button
                     type="button"
@@ -47,7 +47,7 @@ export default function PortraitIntroduction() {
                         alt="Fantasy portrait of Taran on a throne beside a wolf"
                         width={864}
                         height={1152}
-                        sizes="(max-width: 480px) 90vw, 384px"
+                        sizes="(max-width: 720px) 90vw, 672px"
                         className="h-auto w-full rounded-2xl"
                     />
                     <span className="mt-3 inline-block font-semibold text-secondary underline underline-offset-4">
