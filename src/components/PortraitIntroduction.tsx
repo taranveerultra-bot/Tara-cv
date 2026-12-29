@@ -4,10 +4,28 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 
 export default function PortraitIntroduction() {
+    const warrior = useRef<HTMLAudioElement>(null);
     const howl = useRef<HTMLAudioElement>(null);
     const audio = useRef<HTMLAudioElement>(null);
     const [playing, setPlaying] = useState(false);
     const [error, setError] = useState(false);
+
+    async function toggleWarrior() {
+        const player = warrior.current;
+        if (!player) return;
+
+        if (!player.paused) {
+            player.pause();
+            return;
+        }
+
+        setError(false);
+        try {
+            await player.play();
+        } catch {
+            setError(true);
+        }
+    }
 
     function playHowl() {
         const player = howl.current;
@@ -44,7 +62,7 @@ export default function PortraitIntroduction() {
                 >
                     <Image
                         src="/taran-throne-portrait.jpeg"
-                        alt="Fantasy portrait of Taran on a throne beside a wolf"
+                        alt="Fantasy portrait of Taran on a throne beside a wolf, with a fallen warrior in the foreground"
                         width={864}
                         height={1152}
                         sizes="(max-width: 720px) 90vw, 672px"
@@ -61,7 +79,15 @@ export default function PortraitIntroduction() {
                     onClick={playHowl}
                     className="absolute left-[74%] top-[39%] h-[32%] w-[25%] rounded-xl hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
                 />
+                <button
+                    type="button"
+                    aria-label="Play or pause the fallen warrior sound"
+                    title="Play or pause the fallen warrior sound"
+                    onClick={toggleWarrior}
+                    className="absolute bottom-[3%] left-0 h-[24%] w-[53%] rounded-xl hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
+                />
             </div>
+            <audio ref={warrior} src="/fallen-warrior.mp3" preload="none" onError={() => setError(true)} />
             <audio ref={howl} src="/wolf-howl.wav" preload="none" />
             <audio
                 ref={audio}
