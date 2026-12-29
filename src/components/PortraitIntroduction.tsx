@@ -75,14 +75,6 @@ export default function PortraitIntroduction() {
                 onEnded={() => setPlaying(false)}
                 onError={() => setError(true)}
             />
-            <a
-                href="https://www.youtube.com/watch?v=0kMJ-UiSdTc&t=64s"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 inline-block font-semibold text-secondary underline underline-offset-4"
-            >
-                Play on YouTube (1:04)
-            </a>
             {error && <p role="status" className="mt-2 text-sm">The audio couldn’t play. Please try again.</p>}
         </div>
     );
