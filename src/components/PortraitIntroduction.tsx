@@ -40,7 +40,7 @@ export default function PortraitIntroduction() {
         if (player === audio.current) setPlaying(true);
     }
     return (
-        <div className="relative mx-auto mt-10 w-full max-w-[min(36rem,max(15rem,calc(75svh_-_7.5rem)))]">
+        <div className="relative mx-auto mt-10 w-full max-w-[min(39.6rem,max(16.5rem,calc(82.5svh_-_8.25rem)))]">
             <div className="relative">
                 <button
                     type="button"
@@ -53,7 +53,7 @@ export default function PortraitIntroduction() {
                         alt="Fantasy portrait of Taran on a throne beside a wolf, with a fallen warrior in the foreground"
                         width={864}
                         height={1152}
-                        sizes="(max-width: 640px) 90vw, 576px"
+                        sizes="(max-width: 640px) 90vw, 634px"
                         className="h-auto w-full rounded-2xl"
                     />
                 </button>
@@ -63,14 +63,22 @@ export default function PortraitIntroduction() {
                     title="Make the wolf howl"
                     onClick={() => playSound(howl.current, true)}
                     className="absolute left-[74%] top-[42%] h-[34%] w-[25%] rounded-xl hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
-                />
+                >
+                    <span aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 grid size-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/75 text-xs text-white ring-1 ring-white/80">
+                        ▶
+                    </span>
+                </button>
                 <button
                     type="button"
                     aria-label="Play or pause the fallen warrior sound"
                     title="Play or pause the fallen warrior sound"
                     onClick={() => playSound(warrior.current)}
                     className="absolute bottom-[1%] left-0 h-[25%] w-[53%] rounded-xl hover:ring-2 hover:ring-inset hover:ring-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
-                />
+                >
+                    <span aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 grid size-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-black/75 text-xs text-white ring-1 ring-white/80">
+                        ▶
+                    </span>
+                </button>
             </div>
             <button
                 type="button"
